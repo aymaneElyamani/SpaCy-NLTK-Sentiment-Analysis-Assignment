@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Dataset brut (telecharge automatiquement par le notebook)
+data/*
+!data/.gitkeep
+
+# Fichiers temporaires Office / OS
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environnement / IDE
+.env
+.vscode/
+.idea/
